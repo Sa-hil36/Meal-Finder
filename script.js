@@ -71,4 +71,3 @@ form.addEventListener("submit", searchMeal);
 
 const magnifier = document.querySelector(".magnifier");
 magnifier.addEventListener("click", searchMeal);
- const a = 9;
